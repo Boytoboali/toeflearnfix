@@ -1,0 +1,166 @@
+<?= $this->extend('layouts/admin') ?>
+
+<?= $this->section('content') ?>
+
+<div class="dashboard-container">
+
+    <div class="page-header-left">
+
+        <a
+            href="<?= base_url('/admin/question-bank/material/' . $material['id']) ?>"
+            class="btn-back"
+        >
+            <i data-lucide="arrow-left"></i>
+            <span>Back</span>
+        </a>
+
+        <div>
+
+            <h2>
+                Create Question
+            </h2>
+
+            <p>
+                <?= esc($material['title']) ?>
+            </p>
+
+        </div>
+
+    </div>
+
+    <form
+        method="POST"
+        action="<?= base_url('/admin/question-bank/material/' . $material['id'] . '/store-question') ?>"
+    >
+
+        <div class="table-card">
+
+            <div class="form-group">
+
+                <label>
+                    Question Text
+                </label>
+
+                <textarea
+                    name="question_text"
+                    rows="5"
+                    class="form-control"
+                    required
+                ></textarea>
+
+            </div>
+
+            <hr style="margin:20px 0;">
+
+            <div class="form-group">
+
+                <label>
+                    Option A
+                </label>
+
+                <input
+                    type="text"
+                    name="option_a"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Option B
+                </label>
+
+                <input
+                    type="text"
+                    name="option_b"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Option C
+                </label>
+
+                <input
+                    type="text"
+                    name="option_c"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Option D
+                </label>
+
+                <input
+                    type="text"
+                    name="option_d"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Correct Answer
+                </label>
+
+                <select
+                    name="correct_answer"
+                    class="form-control"
+                    required
+                >
+
+                    <option value="A">A</option>
+
+                    <option value="B">B</option>
+
+                    <option value="C">C</option>
+
+                    <option value="D">D</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>
+                    Explanation
+                </label>
+
+                <textarea
+                    name="explanation"
+                    rows="4"
+                    class="form-control"
+                ></textarea>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn-primary btn-action"
+            >
+                Save Question
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+<?= $this->endSection() ?>

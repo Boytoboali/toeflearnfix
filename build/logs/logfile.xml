@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\phpunit.dist.xml" tests="5" assertions="7" errors="0" failures="0" skipped="0" time="0.124866">
+    <testsuite name="App" tests="5" assertions="7" errors="0" failures="0" skipped="0" time="0.124866">
+      <testsuite name="ExampleDatabaseTest" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\database\ExampleDatabaseTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.103197">
+        <testcase name="testModelFindAll" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\database\ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="1" time="0.077678"/>
+        <testcase name="testSoftDeleteLeavesRow" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\database\ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="2" time="0.025518"/>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\session\ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.001840">
+        <testcase name="testSessionSimple" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\session\ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.001840"/>
+      </testsuite>
+      <testsuite name="HealthTest" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\unit\HealthTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.019829">
+        <testcase name="testIsDefinedAppPath" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\unit\HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.001309"/>
+        <testcase name="testBaseUrlHasBeenSet" file="C:\Users\AXIOO\Downloads\toeflearn\toeflearn\tests\unit\HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="2" time="0.018520"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

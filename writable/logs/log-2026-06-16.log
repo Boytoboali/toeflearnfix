@@ -1,0 +1,405 @@
+ERROR - 2026-06-16 13:10:18 --> Can't create table `toeflearn`.`learning_videos` (errno: 150 "Foreign key constraint is incorrectly formed")
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`submaterial_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`submaterial_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`submaterial_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`submaterial_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-16-090117_CreateLearningVideosTable.php(67): CodeIgniter\Database\Forge->createTable('learning_videos')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateLearningVideosTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-06-16 13:24:53 --> Can't create table `toeflearn`.`question_bank` (errno: 150 "Foreign key constraint is incorrectly formed")
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `question_bank` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`group_id` BIGINT UNSIGNED NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`question_code` VARCHAR(100) NOT NULL,
+	`question_source` ENUM(\'mini_quiz\',\'practice\',\'simulation\',\'all\') NOT NULL DEFAULT \'all\',
+	`question_type` ENUM(\'structure\',\'written_expression\',\'reading\',\'listening\') NOT NULL,
+	`question_text` LONGTEXT NULL,
+	`difficulty` ENUM(\'easy\',\'medium\',\'hard\') NOT NULL DEFAULT \'medium\',
+	`explanation` LONGTEXT NULL,
+	`is_active` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_question_bank` PRIMARY KEY(`id`),
+	CONSTRAINT `question_bank_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `question_groups`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `group_id` (`group_id`),
+	KEY `module_id` (`module_id`),
+	KEY `material_id` (`material_id`),
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `question_bank` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`group_id` BIGINT UNSIGNED NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`question_code` VARCHAR(100) NOT NULL,
+	`question_source` ENUM(\'mini_quiz\',\'practice\',\'simulation\',\'all\') NOT NULL DEFAULT \'all\',
+	`question_type` ENUM(\'structure\',\'written_expression\',\'reading\',\'listening\') NOT NULL,
+	`question_text` LONGTEXT NULL,
+	`difficulty` ENUM(\'easy\',\'medium\',\'hard\') NOT NULL DEFAULT \'medium\',
+	`explanation` LONGTEXT NULL,
+	`is_active` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_question_bank` PRIMARY KEY(`id`),
+	CONSTRAINT `question_bank_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `question_groups`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `group_id` (`group_id`),
+	KEY `module_id` (`module_id`),
+	KEY `material_id` (`material_id`),
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `question_bank` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`group_id` BIGINT UNSIGNED NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`question_code` VARCHAR(100) NOT NULL,
+	`question_source` ENUM(\'mini_quiz\',\'practice\',\'simulation\',\'all\') NOT NULL DEFAULT \'all\',
+	`question_type` ENUM(\'structure\',\'written_expression\',\'reading\',\'listening\') NOT NULL,
+	`question_text` LONGTEXT NULL,
+	`difficulty` ENUM(\'easy\',\'medium\',\'hard\') NOT NULL DEFAULT \'medium\',
+	`explanation` LONGTEXT NULL,
+	`is_active` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_question_bank` PRIMARY KEY(`id`),
+	CONSTRAINT `question_bank_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `question_groups`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `group_id` (`group_id`),
+	KEY `module_id` (`module_id`),
+	KEY `material_id` (`material_id`),
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `question_bank` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`group_id` BIGINT UNSIGNED NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`question_code` VARCHAR(100) NOT NULL,
+	`question_source` ENUM(\'mini_quiz\',\'practice\',\'simulation\',\'all\') NOT NULL DEFAULT \'all\',
+	`question_type` ENUM(\'structure\',\'written_expression\',\'reading\',\'listening\') NOT NULL,
+	`question_text` LONGTEXT NULL,
+	`difficulty` ENUM(\'easy\',\'medium\',\'hard\') NOT NULL DEFAULT \'medium\',
+	`explanation` LONGTEXT NULL,
+	`is_active` BOOLEAN NOT NULL DEFAULT 1,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_question_bank` PRIMARY KEY(`id`),
+	CONSTRAINT `question_bank_group_id_foreign` FOREIGN KEY (`group_id`) REFERENCES `question_groups`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `question_bank_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `group_id` (`group_id`),
+	KEY `module_id` (`module_id`),
+	KEY `material_id` (`material_id`),
+	KEY `submaterial_id` (`submaterial_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-16-090332_CreateQuestionBankTable.php(143): CodeIgniter\Database\Forge->createTable('question_bank')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateQuestionBankTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-06-16 13:27:32 --> Can't create table `toeflearn`.`assessment_attempts` (errno: 150 "Foreign key constraint is incorrectly formed")
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `assessment_attempts` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`user_id` BIGINT UNSIGNED NOT NULL,
+	`assessment_type` ENUM(\'mini_quiz\',\'practice_material\',\'practice_type\',\'simulation\') NOT NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`total_questions` INT NOT NULL DEFAULT 0,
+	`correct_answers` INT NOT NULL DEFAULT 0,
+	`listening_score` INT NOT NULL DEFAULT 0,
+	`structure_score` INT NOT NULL DEFAULT 0,
+	`reading_score` INT NOT NULL DEFAULT 0,
+	`total_score` INT NOT NULL DEFAULT 0,
+	`started_at` DATETIME NULL,
+	`finished_at` DATETIME NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_assessment_attempts` PRIMARY KEY(`id`),
+	CONSTRAINT `assessment_attempts_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `user_id` (`user_id`),
+	KEY `assessment_type` (`assessment_type`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `assessment_attempts` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`user_id` BIGINT UNSIGNED NOT NULL,
+	`assessment_type` ENUM(\'mini_quiz\',\'practice_material\',\'practice_type\',\'simulation\') NOT NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`total_questions` INT NOT NULL DEFAULT 0,
+	`correct_answers` INT NOT NULL DEFAULT 0,
+	`listening_score` INT NOT NULL DEFAULT 0,
+	`structure_score` INT NOT NULL DEFAULT 0,
+	`reading_score` INT NOT NULL DEFAULT 0,
+	`total_score` INT NOT NULL DEFAULT 0,
+	`started_at` DATETIME NULL,
+	`finished_at` DATETIME NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_assessment_attempts` PRIMARY KEY(`id`),
+	CONSTRAINT `assessment_attempts_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `user_id` (`user_id`),
+	KEY `assessment_type` (`assessment_type`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `assessment_attempts` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`user_id` BIGINT UNSIGNED NOT NULL,
+	`assessment_type` ENUM(\'mini_quiz\',\'practice_material\',\'practice_type\',\'simulation\') NOT NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`total_questions` INT NOT NULL DEFAULT 0,
+	`correct_answers` INT NOT NULL DEFAULT 0,
+	`listening_score` INT NOT NULL DEFAULT 0,
+	`structure_score` INT NOT NULL DEFAULT 0,
+	`reading_score` INT NOT NULL DEFAULT 0,
+	`total_score` INT NOT NULL DEFAULT 0,
+	`started_at` DATETIME NULL,
+	`finished_at` DATETIME NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_assessment_attempts` PRIMARY KEY(`id`),
+	CONSTRAINT `assessment_attempts_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `user_id` (`user_id`),
+	KEY `assessment_type` (`assessment_type`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `assessment_attempts` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`user_id` BIGINT UNSIGNED NOT NULL,
+	`assessment_type` ENUM(\'mini_quiz\',\'practice_material\',\'practice_type\',\'simulation\') NOT NULL,
+	`module_id` BIGINT UNSIGNED NULL,
+	`material_id` BIGINT UNSIGNED NULL,
+	`submaterial_id` BIGINT UNSIGNED NULL,
+	`total_questions` INT NOT NULL DEFAULT 0,
+	`correct_answers` INT NOT NULL DEFAULT 0,
+	`listening_score` INT NOT NULL DEFAULT 0,
+	`structure_score` INT NOT NULL DEFAULT 0,
+	`reading_score` INT NOT NULL DEFAULT 0,
+	`total_score` INT NOT NULL DEFAULT 0,
+	`started_at` DATETIME NULL,
+	`finished_at` DATETIME NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_assessment_attempts` PRIMARY KEY(`id`),
+	CONSTRAINT `assessment_attempts_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_module_id_foreign` FOREIGN KEY (`module_id`) REFERENCES `learning_modules`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	CONSTRAINT `assessment_attempts_submaterial_id_foreign` FOREIGN KEY (`submaterial_id`) REFERENCES `learning_submaterials`(`id`) ON DELETE CASCADE ON UPDATE SET NULL,
+	KEY `user_id` (`user_id`),
+	KEY `assessment_type` (`assessment_type`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-16-091437_CreateAssessmentAttemptsTable.php(139): CodeIgniter\Database\Forge->createTable('assessment_attempts')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateAssessmentAttemptsTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-06-16 15:10:37 --> Table 'roles' already exists
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `roles` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`name` VARCHAR(50) NOT NULL,
+	`slug` VARCHAR(50) NOT NULL UNIQUE,
+	`description` TEXT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_roles` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `roles` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`name` VARCHAR(50) NOT NULL,
+	`slug` VARCHAR(50) NOT NULL UNIQUE,
+	`description` TEXT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_roles` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `roles` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`name` VARCHAR(50) NOT NULL,
+	`slug` VARCHAR(50) NOT NULL UNIQUE,
+	`description` TEXT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_roles` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `roles` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`name` VARCHAR(50) NOT NULL,
+	`slug` VARCHAR(50) NOT NULL UNIQUE,
+	`description` TEXT NULL,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_roles` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-16-085623_CreateRolesTable.php(47): CodeIgniter\Database\Forge->createTable('roles')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateRolesTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-06-16 15:14:44 --> Can't create table `toeflearn`.`learning_videos` (errno: 150 "Foreign key constraint is incorrectly formed")
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`material_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_material_id_foreign` FOREIGN KEY (`material_id`) REFERENCES `learning_materials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `material_id` (`material_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`material_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_material_id_foreign` FOREIGN KEY (`material_id`) REFERENCES `learning_materials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `material_id` (`material_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`material_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_material_id_foreign` FOREIGN KEY (`material_id`) REFERENCES `learning_materials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `material_id` (`material_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 4 SYSTEMPATH\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `learning_videos` (
+	`id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+	`material_id` BIGINT UNSIGNED NOT NULL,
+	`title` VARCHAR(255) NOT NULL,
+	`video_type` ENUM(\'youtube\',\'upload\') NOT NULL DEFAULT \'youtube\',
+	`video_url` VARCHAR(500) NULL,
+	`duration_seconds` INT NOT NULL DEFAULT 0,
+	`created_at` DATETIME NULL,
+	`updated_at` DATETIME NULL,
+	CONSTRAINT `pk_learning_videos` PRIMARY KEY(`id`),
+	CONSTRAINT `learning_videos_material_id_foreign` FOREIGN KEY (`material_id`) REFERENCES `learning_materials`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+	KEY `material_id` (`material_id`)
+) DEFAULT CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci')
+ 5 APPPATH\Database\Migrations\2026-06-16-090117_CreateLearningVideosTable.php(68): CodeIgniter\Database\Forge->createTable('learning_videos')
+ 6 SYSTEMPATH\Database\MigrationRunner.php(1014): App\Database\Migrations\CreateLearningVideosTable->up()
+ 7 SYSTEMPATH\Database\MigrationRunner.php(202): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+ 8 SYSTEMPATH\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(null)
+ 9 SYSTEMPATH\CLI\SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+10 SYSTEMPATH\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run([])
+12 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', [])
+13 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))

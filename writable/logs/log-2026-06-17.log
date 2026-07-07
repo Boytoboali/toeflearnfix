@@ -1,0 +1,112 @@
+CRITICAL - 2026-06-17 06:10:34 --> ErrorException: Undefined variable $material
+[Method: GET, Route: admin/material-examples/create/3]
+in APPPATH\Views\admin\material_examples\create.php on line 20.
+ 1 APPPATH\Views\admin\material_examples\create.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $material', 'C:\\laragon\\www\\toeflearn\\app\\Views\\admin\\material_examples\\create.php', 20)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\toeflearn\\app\\Views\\admin\\material_examples\\create.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('admin/material_examples/create', [], true)
+ 5 APPPATH\Controllers\Admin\MaterialExampleController.php(19): view('admin/material_examples/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\MaterialExampleController->create('3')
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MaterialExampleController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+ERROR - 2026-06-17 16:07:05 --> Duplicate entry 'sd' for key 'slug'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (:module_id:, :title:, :slug:, :description:, :estimated_minutes:, :sort_order:, :is_active:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Admin\MaterialController.php(87): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\MaterialController->store()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MaterialController))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 16:07:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'sd' for key 'slug'
+[Method: POST, Route: admin/materials/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (:module_id:, :title:, :slug:, :description:, :estimated_minutes:, :sort_order:, :is_active:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Admin\MaterialController.php(87): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\MaterialController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MaterialController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 16:07:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'sd' for key 'slug'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (:module_id:, :title:, :slug:, :description:, :estimated_minutes:, :sort_order:, :is_active:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Admin\MaterialController.php(87): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\MaterialController->store()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MaterialController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 16:07:05 --> [Caused by] mysqli_sql_exception: Duplicate entry 'sd' for key 'slug'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (\'2\', \'sd\', \'sd\', \'\', 0, 0, 1, \'2026-06-17 16:07:05\', \'2026-06-17 16:07:05\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2343): CodeIgniter\Database\BaseConnection->query('INSERT INTO `learning_materials` (`module_id`, `title`, `slug`, `description`, `estimated_minutes`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES (:module_id:, :title:, :slug:, :description:, :estimated_minutes:, :sort_order:, :is_active:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(357): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(670): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Admin\MaterialController.php(87): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin\MaterialController->store()
+10 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MaterialController))
+11 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 23:15:54 --> Error: Class "App\Models\QuestionBankModel" not found
+[Method: GET, Route: admin/materials/edit/1]
+in APPPATH\Controllers\Admin\MaterialController.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Admin\MaterialController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 23:15:58 --> Error: Class "App\Models\QuestionBankModel" not found
+[Method: GET, Route: admin/materials/11]
+in APPPATH\Controllers\Admin\MaterialController.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Admin\MaterialController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-17 23:18:14 --> Error: Class "App\Models\QuestionBankModel" not found
+[Method: GET, Route: admin/materials/11]
+in APPPATH\Controllers\Admin\MaterialController.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(944): App\Controllers\Admin\MaterialController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(511): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-17 23:22:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-17 23:22:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,1285 @@
+DEBUG - 2026-06-21 02:41:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 03:05:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:21:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:24:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 06:28:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:24:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:25:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:25:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:27:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:37:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:39:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:39:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:40:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:42:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:42:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:43:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:45:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:45:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:51:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:57:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:57:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 07:58:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:24:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:24:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:24:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:24:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:36:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:36:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 08:36:35 --> ErrorException: Undefined variable $user
+[Method: GET, Route: student/lesson/38]
+in APPPATH\Controllers\StudentController.php on line 768.
+ 1 APPPATH\Controllers\StudentController.php(768): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $user', 'D:\\laragon\\www\\toeflearn\\app\\Controllers\\StudentController.php', 768)
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->lesson(38)
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 08:39:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:40:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:43:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:43:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:48:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 08:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:02:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:11:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:11:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:11:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:14:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:14:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:14:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:18:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:20:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:21:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:22:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:22:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:23:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:23:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:23:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:23:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:45:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 09:58:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-21 09:58:18 --> Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\StudentController.php(762): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 09:58:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'question_source' in 'where clause'
+[Method: GET, Route: student/material/38]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 2 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\StudentController.php(762): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 09:58:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 4 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\StudentController.php(762): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 09:58:18 --> [Caused by] mysqli_sql_exception: Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\StudentController.php(762): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 10:02:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-21 10:02:38 --> Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\StudentController.php(749): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 10:02:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'question_source' in 'where clause'
+[Method: GET, Route: student/material/38]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 2 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\StudentController.php(749): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 10:02:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 4 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\StudentController.php(749): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 10:02:38 --> [Caused by] mysqli_sql_exception: Unknown column 'question_source' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `question_bank`
+WHERE `material_id` = 38
+AND `is_active` = 1
+AND   (
+`question_source` = \'mini_quiz\'
+OR `question_source` = \'all\'
+ )
+ORDER BY `id` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `question_bank`
+WHERE `material_id` = :material_id:
+AND `is_active` = :is_active:
+AND   (
+`question_source` = :question_source:
+OR `question_source` = :question_source.1:
+ )
+ORDER BY `id` ASC', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\StudentController.php(749): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->material('38')
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 10:31:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:14:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:15:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:15:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:15:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:15:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:15:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:25:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:25:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:25:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:25:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:29:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:34:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:34:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:36:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:45:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:45:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:45:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:48:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:49:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:49:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:54:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:54:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 11:55:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 12:03:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templates/header.php"
+[Method: GET, Route: student/speaking-practice]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templates/header.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('templates/header', null, true)
+ 3 APPPATH\Views\student\speaking_practice.php(1): CodeIgniter\View\View->include('templates/header')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\speaking_practice.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/speaking_practice', [], true)
+ 7 APPPATH\Controllers\StudentController.php(678): view('student/speaking_practice', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->speakingPractice()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 12:03:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templates/header.php"
+[Method: GET, Route: student/speaking-practice]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templates/header.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('templates/header', null, true)
+ 3 APPPATH\Views\student\speaking_practice.php(1): CodeIgniter\View\View->include('templates/header')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\speaking_practice.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/speaking_practice', [], true)
+ 7 APPPATH\Controllers\StudentController.php(678): view('student/speaking_practice', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->speakingPractice()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 12:06:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templates/header.php"
+[Method: GET, Route: student/speaking-practice]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templates/header.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('templates/header', null, true)
+ 3 APPPATH\Views\student\speaking_practice.php(1): CodeIgniter\View\View->include('templates/header')
+ 4 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\speaking_practice.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/speaking_practice', [], true)
+ 7 APPPATH\Controllers\StudentController.php(678): view('student/speaking_practice', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->speakingPractice()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 12:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:10:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:12:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:13:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:13:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:14:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:14:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:18:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:28:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:28:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:37:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:48:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:48:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 12:49:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:02:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:03:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:06:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:09:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:12:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:12:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:19:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:20:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:20:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:23:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:25:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:28:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:33:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:34:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:36:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:42:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:45:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:46:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:58:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 13:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:05:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 14:05:36 --> ErrorException: Undefined array key "estimated_minutes"
+[Method: GET, Route: student/quiz-by-type/reading]
+in APPPATH\Views\student\quiz_by_type_reading.php on line 88.
+ 1 APPPATH\Views\student\quiz_by_type_reading.php(88): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "estimated_minutes"', 'D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_type_reading.php', 88)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_type_reading.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/quiz_by_type_reading', [], true)
+ 5 APPPATH\Controllers\StudentController.php(894): view('student/quiz_by_type_reading', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByTypeCategory('reading')
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 14:09:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:10:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:11:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 14:14:23 --> ParseError: syntax error, unexpected token "=>"
+[Method: GET, Route: student/quiz-by-type]
+in APPPATH\Controllers\StudentController.php on line 684.
+ 1 VENDORPATH\composer\ClassLoader.php(428): Composer\Autoload\includeFile('D:\\laragon\\www\\toeflearn\\vendor\\composer/../../app/Controllers/StudentController.php')
+ 2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Controllers\\StudentController')
+ 3 SYSTEMPATH\Router\Router.php(790): class_exists('\\App\\Controllers\\StudentController')
+ 4 SYSTEMPATH\Router\Router.php(228): CodeIgniter\Router\Router->processRouteAttributes()
+ 5 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('student/quiz-by-type')
+ 6 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 14:15:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:18:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:19:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:19:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:20:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:20:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:21:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:22:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:22:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:23:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:23:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:25:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:25:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:25:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:31:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:32:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:44:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:46:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:46:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:48:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:48:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:54:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:56:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:56:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 14:59:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:01:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:04:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:05:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:08:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:10:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:11:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:14:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:16:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:17:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:20:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:22:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:27:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:27:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 15:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:08:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:11:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:16:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 16:20:59 --> ErrorException: Undefined variable $totalQuestions
+[Method: GET, Route: student/quiz-by-material]
+in APPPATH\Views\student\quiz_by_material.php on line 203.
+ 1 APPPATH\Views\student\quiz_by_material.php(203): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalQuestions', 'D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_material.php', 203)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_material.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/quiz_by_material', [], true)
+ 5 APPPATH\Controllers\StudentController.php(664): view('student/quiz_by_material', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:22:21 --> ErrorException: Undefined variable $totalQuestions
+[Method: GET, Route: student/quiz-by-material]
+in APPPATH\Views\student\quiz_by_material.php on line 203.
+ 1 APPPATH\Views\student\quiz_by_material.php(203): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalQuestions', 'D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_material.php', 203)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\toeflearn\\app\\Views\\student\\quiz_by_material.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('student/quiz_by_material', [], true)
+ 5 APPPATH\Controllers\StudentController.php(664): view('student/quiz_by_material', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 16:34:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-21 16:34:33 --> Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:34:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+[Method: GET, Route: student/quiz-by-material]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 2 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:34:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 4 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:34:33 --> [Caused by] mysqli_sql_exception: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 16:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-21 16:35:10 --> Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+[Method: GET, Route: student/quiz-by-material]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 2 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 4 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:10 --> [Caused by] mysqli_sql_exception: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 16:35:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-21 16:35:16 --> Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+[Method: GET, Route: student/quiz-by-material]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 2 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 4 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 5 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 4 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+CRITICAL - 2026-06-21 16:35:16 --> [Caused by] mysqli_sql_exception: Expression #6 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'toeflearn.ump.completion_percentage' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = 1
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `lm`.`id`, `lm`.`module_id`, `lm`.`title`, `lm`.`description`, `lm`.`estimated_minutes`, COALESCE(ump.completion_percentage, 0) AS completion_percentage, COALESCE(ump.material_completed, 0) AS material_completed, COALESCE(COUNT(qb.id), 0) AS question_count, `learning_modules`.`title` AS `module_title`, `learning_modules`.`sort_order` AS `module_sort_order`
+FROM `learning_materials` `lm`
+LEFT JOIN question_bank qb ON qb.material_id = lm.id AND qb.is_active = 1
+LEFT JOIN user_material_progress ump ON ump.material_id = lm.id AND ump.user_id = 22
+LEFT JOIN learning_modules ON learning_modules.id = lm.module_id
+WHERE `lm`.`is_active` = :lm.is_active:
+GROUP BY `lm`.`id`, `learning_modules`.`title`, `learning_modules`.`sort_order`
+ORDER BY `learning_modules`.`sort_order` ASC, `lm`.`sort_order` ASC', [...], false)
+ 5 APPPATH\Controllers\StudentController.php(689): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->quizByMaterial()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 16:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:35:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:36:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:39:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:41:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:43:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:45:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:48:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:51:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:56:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:56:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:59:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:59:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 16:59:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:27:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:46:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:46:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:53:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:54:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:54:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:57:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 17:58:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:15:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:15:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:15:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:15:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:15:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:16:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:17:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:18:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:18:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:18:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:19:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:20:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:20:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:20:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:20:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:22:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:27:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:28:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:29:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:29:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:29:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:30:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:30:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:32:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:32:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:36:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:36:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:36:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:37:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:37:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:37:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:37:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:37:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:47:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:47:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 21:47:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:04:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:13:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:14:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:18:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:21:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:27:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:27:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:27:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:33:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:33:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-21 22:38:22 --> ErrorException: filter_var(): Unknown filter with ID 0
+[Method: GET, Route: student/toefl-section-complete]
+in SYSTEMPATH\HTTP\RequestTrait.php on line 341.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'filter_var(): Unknown filter with ID 0', 'D:\\laragon\\www\\toeflearn\\vendor\\codeigniter4\\framework\\system\\HTTP\\RequestTrait.php', 341)
+ 2 SYSTEMPATH\HTTP\RequestTrait.php(341): filter_var('0', 0, 0)
+ 3 SYSTEMPATH\HTTP\IncomingRequest.php(569): CodeIgniter\HTTP\Request->fetchGlobal('get', 'correct', 0, 0)
+ 4 APPPATH\Controllers\StudentController.php(962): CodeIgniter\HTTP\IncomingRequest->getGet('correct', 0)
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\StudentController->toeflSectionComplete()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StudentController))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\toeflearn\\public\\index.php')
+DEBUG - 2026-06-21 22:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:40:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:40:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:52:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:53:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 22:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:06:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:06:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:07:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:07:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:08:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:08:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:08:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:08:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:18:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:32:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:33:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:33:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:33:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:49:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:49:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:49:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-21 23:56:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
