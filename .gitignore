@@ -1,2 +1,9 @@
-.env 
-vendor/ 
+.env
+/vendor/
+/writable/
+/node_modules/
+*.sql
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
